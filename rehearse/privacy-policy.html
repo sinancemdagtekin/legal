@@ -37,37 +37,40 @@
 <p class="muted">Rehearse · Effective date: December 22, 2026.</p>
 <hr>
 <h2>Who we are</h2>
-<p>Rehearse is published by SCD Lab, operated by Sinan Cem Dağtekin, who is the data controller for the personal data handled in connection with the app. This policy describes the Android test version of Rehearse.</p>
+<p>Rehearse is published by SCD Lab. Sinan Cem Dağtekin operates SCD Lab and is the data controller for personal information handled through the app.</p>
 <h2>Information we handle</h2>
 <ul>
-<li><strong>Scripts:</strong> You can paste text, select a PDF or text file, or photograph script pages. The material you submit is sent to our script-processing service to identify roles and dialogue. The resulting script is stored on your device.</li>
-<li><strong>Voice:</strong> When you practice or rehearse, the app uses your microphone and Android's speech recognition service to convert speech to text. Depending on your device and selected service, audio may be sent to the service provider, commonly Google. Rehearse does not save an audio recording of these practice sessions.</li>
-<li><strong>Self-tapes:</strong> When you choose to record, the app uses your camera and microphone. Videos are stored in the app's folder on your device. They are not uploaded to our server. You may choose to send a video to another app using the share menu.</li>
-<li><strong>Local app data:</strong> Scripts, memorization progress, settings, and up to the last 30 rehearsal records, including text and timing but not audio, are stored on your device. You may choose to share rehearsal records from Settings.</li>
-<li><strong>Contact:</strong> If you email us, we receive the information you include in your message and your email address.</li>
+<li><strong>Scripts and images:</strong> When you add a script, you may paste text, select a PDF or text file, or photograph pages. The submitted content is sent to our script-parsing service and then to OpenAI to identify roles and lines. The parsed script is stored on your device.</li>
+<li><strong>Speech:</strong> During memorization and rehearsal, your speech is sent to the Android speech recognition service selected on your device, often a Google service, for transcription. Rehearse does not save an audio recording of these sessions.</li>
+<li><strong>Self-tapes:</strong> When you record a self-tape, the camera and microphone capture video and audio. The video is stored in the app's folder on your device. It is not uploaded by Rehearse; you can choose to send it to another app through the share menu.</li>
+<li><strong>Practice data:</strong> Scripts, memorization progress, settings, and up to 30 recent rehearsal records containing text and times are stored on your device. The rehearsal records do not contain audio. You may choose to share them from Settings.</li>
+<li><strong>Technical information:</strong> Our service providers may process technical information, such as request metadata, to operate and secure their services. If you contact us, we receive the information you include in your message.</li>
 </ul>
-<p>Rehearse does not require an account. This test version has no advertising or analytics.</p>
+<p>This test version has no user accounts, advertising, advertising identifier, or analytics according to its current implementation.</p>
 <h2>How we use it</h2>
-<p>We use submitted script material to separate roles and dialogue, speech recognition to follow your spoken lines and support practice, and local data to retain your scripts, progress and settings. We use camera and microphone access for features you initiate. We use messages you send us to respond to requests and provide support.</p>
+<p>We use script content to identify roles and lines; speech transcription to follow your practice and provide feedback; the camera and microphone to record self-tapes or photograph pages when requested; and locally stored data to maintain your scripts, progress, settings, and rehearsal history. We use support messages to respond to you.</p>
 <h2>Third-party services</h2>
 <ul>
-<li><strong>Cloudflare Workers and OpenAI:</strong> When you add a script, the submitted material is sent to our Cloudflare Worker, which forwards it to the OpenAI API for parsing. The parsed result is returned to the app. Our Worker does not store or log script content. We send the OpenAI request with `store: false`; this does not prevent all provider retention, including abuse-monitoring retention. Cloudflare may process request-related technical information under its own service configuration and policies.</li>
-<li><strong>Android speech recognition and text-to-speech:</strong> Your device's selected speech recognition provider processes your voice; its handling and retention depend on that provider and device settings. The app uses the device's text-to-speech engine to read dialogue.</li>
-<li><strong>Google Play Billing and RevenueCat:</strong> The RevenueCat SDK is included, but purchases are not enabled and no RevenueCat API key is configured in this test version. Google Play Billing is not used for purchases in this version. We will update this policy if purchase processing is enabled.</li>
-<li><strong>Apps you choose for sharing:</strong> If you share a self-tape or rehearsal record, the receiving app handles its copy under its own policies.</li>
+<li><strong>Cloudflare Workers</strong> hosts the script-parsing service. Content submitted for parsing passes through this service to OpenAI. Cloudflare may process request metadata under its own service arrangements.</li>
+<li><strong>OpenAI</strong> processes submitted script content to return a structured script. Requests are sent with `store: false`; OpenAI may nevertheless retain information for a limited period for abuse monitoring under its applicable API policies.</li>
+<li><strong>Android speech recognition:</strong> The recognition service selected on your device processes speech during memorization and rehearsal. Its provider's privacy practices apply.</li>
+<li><strong>Android text-to-speech:</strong> The app uses the device's text-to-speech engine to read roles aloud. The engine's provider and processing practices depend on your device and settings.</li>
+<li><strong>Google Play Billing and RevenueCat:</strong> The current test version does not offer purchases or subscriptions. The RevenueCat SDK is included but is not configured with a key. If billing is enabled in a future version, we will update this policy to describe the relevant processing.</li>
+<li><strong>Apps you choose for sharing:</strong> If you share a self-tape or rehearsal record, the receiving app handles it under its own policies.</li>
 </ul>
+<p>These providers may process data in countries other than yours, subject to applicable safeguards and law.</p>
 <h2>How long we keep it</h2>
-<p>Scripts, progress, settings, self-tapes and rehearsal records remain on your device until you remove them or clear the app's data, subject to any copies or backups you have made. Rehearsal history is limited to the latest 30 records. Our script-processing service does not retain script content after processing. OpenAI may retain content in abuse-monitoring logs, generally for up to 30 days, with exceptions under its policies. Providers may retain technical data according to their own policies and service configurations. We retain support messages as needed to respond and meet applicable obligations.</p>
+<p>Scripts, progress, settings, rehearsal records, and self-tape videos remain on your device until you remove the app's data or uninstall the app, subject to any device backups or copies you have made. The parsing service is designed not to save or log submitted script content after processing. OpenAI may retain information for abuse monitoring under its applicable policies. Service-provider technical logs may have separate retention periods.</p>
 <h2>Your rights</h2>
-<p>Depending on where you live and subject to applicable law, you may have rights to access, correct, delete, restrict or object to processing of your personal data, or request a portable copy. Under the EU/UK GDPR, you may also have the right to complain to a data protection authority. Under Türkiye's Personal Data Protection Law No. 6698 (KVKK), you may exercise applicable rights concerning your personal data and apply to the relevant authority where appropriate. Contact us to make a request; we may need information to verify it.</p>
+<p>Depending on where you live, you may have rights under the GDPR or Türkiye's Personal Data Protection Law No. 6698 (KVKK), including rights to access, correct, delete, or obtain information about the processing of your personal data. You may also have rights to object, restrict processing, or request a copy where applicable. To exercise your rights, contact us using the details below. You may also contact your relevant data protection authority.</p>
 <h2>Data deletion</h2>
-<p>You can remove local app data by clearing Rehearse's storage in Android settings or uninstalling the app. This does not necessarily remove device backups or copies you shared with other apps. Contact us to request deletion of personal data in support correspondence or other data we can identify and control. Because script processing does not require an account, we may be unable to identify a particular request or delete data held by a provider before its retention period ends. You can also contact the relevant provider about data it controls.</p>
+<p>To remove data stored by Rehearse on your device, clear the app's storage in Android settings or uninstall the app. Separately delete any backups or copies you created or shared. For a request concerning information we or our service providers may hold, contact us. Because the app has no account, we may be unable to identify a particular parsing request or link it to you without sufficient information. Some information may need to be retained where legally required.</p>
 <h2>Children</h2>
-<p>Rehearse is intended for adult actors and acting students and is not directed to children under 13. If you believe a child under 13 has provided personal data to us, contact us so we can review the situation and take appropriate action.</p>
+<p>Rehearse is not directed to children under 13. If you believe a child under 13 has provided personal information through the app, contact us so we can review the request.</p>
 <h2>Changes</h2>
-<p>We may update this policy when the app or its data practices change. The updated policy will be published on this page.</p>
+<p>We may update this policy when the app or its data practices change. The updated policy will be made available on this page.</p>
 <h2>Contact</h2>
-<p>For privacy questions or requests, contact SCD Lab at <a href="mailto:sinancemdagtekin@gmail.com.">sinancemdagtekin@gmail.com.</a></p>
+<p>For privacy questions or requests, contact Sinan Cem Dağtekin at <a href="mailto:sinancemdagtekin@gmail.com.">sinancemdagtekin@gmail.com.</a></p>
 <hr>
 <p class="muted">Rehearse is published by SCD Lab. SCD Lab is operated by Sinan Cem Dağtekin, who acts as the data controller.
 Contact for all privacy-related requests: <a href="mailto:sinancemdagtekin@gmail.com">sinancemdagtekin@gmail.com</a>.</p>
